@@ -4,6 +4,7 @@ sidebar_position: 8
 ---
 
 <!-- AUDITING-FEATURES: start -->
+
 In AuditHub, an `issue` is a tracked security concern identified during an audit or review. Issues are created and managed inside a [project](/saas/guide/concepts/projects) so auditors and developers can collaborate on remediation with a shared source of truth.
 
 Issues can be created from manual review (e.g., from a code selection) or by promoting a [finding](/saas/guide/concepts/findings). In many workflows, the final set of issues becomes the basis for the audit report.
@@ -11,6 +12,7 @@ Issues can be created from manual review (e.g., from a code selection) or by pro
 ## Why issues matter
 
 An issue:
+
 - Tracks work that requires follow-up (investigation, fixes, retesting, and verification).
 - Captures the rationale behind decisions (severity, impact, likelihood) and keeps them consistent across the team.
 - Anchors collaboration between auditors and developers through structured discussions.
@@ -19,6 +21,7 @@ An issue:
 ## What an issue represents
 
 Conceptually, an issue represents:
+
 - A security problem statement with context and evidence.
 - One or more affected locations in the codebase (paths and line ranges).
 - An evolving record of discussion and resolution progress.
@@ -36,6 +39,7 @@ The issue model is defined by what AuditHub currently uses. Key attributes inclu
 ### Markers
 
 Issues include markers to help prioritize and categorize work, such as:
+
 - **Likelihood**
 - **Impact**
 - **Severity**
@@ -45,6 +49,7 @@ Issues include markers to help prioritize and categorize work, such as:
 ### Affected files
 
 An issue can reference one or more affected file paths. For each file, AuditHub can capture:
+
 - A specific line range, or
 - The entire file (when the issue applies broadly)
 
@@ -57,12 +62,14 @@ If a tool produced findings that were confirmed as relevant, they can be promote
 ### Collaboration
 
 Issues support collaboration between auditors and developers:
+
 - Issues can be shared with developers when ready.
 - Issues can be updated with resolution information, such as pull request and commit references, to document where and how the issue was addressed.
 
 ### Visibility
 
 Issues can have different visibility:
+
 - **Not visible to developers** (not shared yet)
 - **Visible to developers**
 
@@ -71,6 +78,7 @@ In the UI, this is reflected in the **Visibility** column (eye icon) in the issu
 ### Actions
 
 Common issue actions include:
+
 - **Create**, **Edit**, and **Delete**
 - **Copy issue link** for sharing
 - **Copy description markdown** for exporting the write-up
@@ -83,6 +91,7 @@ Issues include a discussion area where participants can post messages, share con
 #### Discussion message model
 
 Each discussion message captures:
+
 - **Author**
 - **Timestamp**
 - **Text**
@@ -92,6 +101,7 @@ Messages can be copied (as Markdown), edited, or deleted.
 ### Issue states
 
 Issues move through a lifecycle as they are verified, shared, discussed, and resolved. The main states include:
+
 - **Draft**: The issue is being written up and reviewed internally (not yet shared with developers).
 - **Ready to share**: The issue is verified and ready to be shared with developers.
 - **Open**: The issue is shared and actively being worked on.
@@ -103,5 +113,8 @@ Issues move through a lifecycle as they are verified, shared, discussed, and res
 ## Where to view and manage issues
 
 Issues are managed in the **Audit Issue Management** view of the project viewer. See:
+
 - [Audit Issue Management](/saas/guide/pages/projects/project_viewer/audit_issue_management)
+
+For a project-wide view, see [Issues](/saas/guide/pages/projects#issues).
 <!-- AUDITING-FEATURES: end -->

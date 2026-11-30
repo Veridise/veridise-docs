@@ -14,6 +14,7 @@ Deleting a version permanently removes that snapshot and all information tied to
 ## Why versions matter
 
 A version:
+
 - Makes results reproducible: running a tool against the same version should produce comparable output.
 - Preserves traceability: you can always see what code was analyzed for a given task.
 - Enables iteration: you can analyze multiple versions of the same project over time and compare outcomes.
@@ -22,6 +23,7 @@ A version:
 ## What a version represents
 
 Conceptually, a version represents:
+
 - The source code snapshot itself (as uploaded or fetched).
 - Provenance information about how AuditHub obtained it (e.g., from a GitHub repository, a URL, or an uploaded file).
 - Derived metadata created during ingestion to support browsing and analysis (e.g., a directory catalog and other extracted data used by tools).
@@ -52,6 +54,7 @@ Versions capture where the snapshot came from. In the UI, this is the **Access m
 ## Where to manage versions
 
 Versions are selected and managed from the version dropdown in the **Project Viewer** page. From there you can:
+
 - Create a new version.
 - Switch the active version.
 - Rename, download, or delete an existing version (at least one version must always exist).

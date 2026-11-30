@@ -4,6 +4,7 @@ sidebar_position: 7
 ---
 
 <!-- AUDITING-FEATURES: start -->
+
 In AuditHub, a `finding` is a result produced by an automated security tool run. Findings are created by [tasks](/saas/guide/concepts/tasks) and are always tied back to the exact [version](/saas/guide/concepts/versions) and tool run that produced them.
 
 Findings represent potential security issues. They are meant to be reviewed, discussed, and triaged so teams can decide what needs follow-up.
@@ -11,6 +12,7 @@ Findings represent potential security issues. They are meant to be reviewed, dis
 ## Why findings matter
 
 A finding:
+
 - Highlights a potential issue detected by a tool, with enough context to investigate.
 - Helps prioritize review work using severity and filtering.
 - Captures review decisions through triage (e.g., true positive vs false positive).
@@ -20,6 +22,7 @@ A finding:
 ## What a finding represents
 
 Conceptually, a finding represents:
+
 - A tool’s observation about a specific piece of code (often a precise file location).
 - A severity level that helps communicate impact/priority.
 - A human-readable explanation that supports manual review.
@@ -62,4 +65,6 @@ Findings can have dedicated discussion threads tied directly to the finding itse
 
 - Task-level findings and triage: [Task Summary](/saas/guide/pages/projects/project_viewer/task_summary)
 - Aggregated findings across tool runs: [Audit Issue Management](/saas/guide/pages/projects/project_viewer/audit_issue_management)
+
+For a project-wide view, see [Findings](/saas/guide/pages/projects#findings).
 <!-- AUDITING-FEATURES: end -->

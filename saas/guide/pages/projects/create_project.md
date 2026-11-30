@@ -5,6 +5,7 @@ sidebar_position: 1
 
 You can create a new project by clicking either of the two highlighted options below. This will open a wizard that guides you through the setup steps for the project.
 Please note that during project creation we also create the first version of the project, which is called `initial`. Thus, through the project creation:
+
 1. We define the project attributes
 2. We create the first project source code version
 
@@ -45,7 +46,7 @@ By selecting this option, you must provide the URL of a GitHub repository. Pleas
 ![image](../../../screenshots/project_creation_wizard_git_option.png)
 
 :::note
-If a commit hash or revision is provided, auditors can trace the exact GitHub commit associated with the source code and ensure that the correct scope is being reviewed. This information is linked to the version and can be viewed or edited in the [Project Viewer](/saas/guide/pages/projects/project_viewer/project_configuration_and_version_management.md#version-actions) page.
+If a commit hash or revision is provided, auditors can trace the exact GitHub commit associated with the source code and ensure that the correct scope is being reviewed. This information is linked to the version and can be viewed or edited in the [Project Viewer](/saas/guide/pages/projects/project_viewer/project_configuration_and_version_management#version-actions) page.
 :::
 
 :::info
@@ -54,31 +55,30 @@ This configuration is primarily relevant for the AuditHub tools that will be app
 
 Please note that once the source is uploaded, AuditHub automatically detects the project attributes. As you move through the wizard, you will notice that these fields are prefilled.
 
-Because uploaded sources can vary, auto-detection may not always produce the expected values. In these cases, you can manually adjust the detected information. For completeness, this section walks you through the extended setup options so you can understand what is available and update the auto-detected values when needed. 
+Because uploaded sources can vary, auto-detection may not always produce the expected values. In these cases, you can manually adjust the detected information. For completeness, this section walks you through the extended setup options so you can understand what is available and update the auto-detected values when needed.
 :::
-
 
 ## Project Paths
 
 Here, you must select the paths relevant to your project:
 
-* **Source path**: the folder containing the project’s source files
-* **Include path**: the folder containing the project’s dependencies, if any
-* **[V] Specs path**: the folder containing embedded [V] specifications to be used by our fuzzing tool (OrCa), if any
-* **Hints path**: the folder containing embedded hints to be used by our fuzzing tool (OrCa), if any.
+- **Source path**: the folder containing the project’s source files
+- **Include path**: the folder containing the project’s dependencies, if any
+- **[V] Specs path**: the folder containing embedded [V] specifications to be used by our fuzzing tool (OrCa), if any
+- **Hints path**: the folder containing embedded hints to be used by our fuzzing tool (OrCa), if any.
 
 ![image](../../../screenshots/project_creation_wizard_project_paths.png)
 
-
 <!-- AUDITING-FEATURES: start -->
+
 ## Project Contents
 
 Select the types of code included in your project. Your selection determines which AuditHub tools will be available to analyze the project’s source code. If none of the options below are selected, AuditHub will not display any tools. This is the default setting, particularly for projects intended for manual review only.
 
-* **Solidity contracts** will enable OrCa and DeFi Vanguard
-* **Circom circuits** will enable ZK Vanguard (Circom) and Picus (Circom)
-* **Picus files** will enable Picus
-* **LLZK files** will enable ZK Vanguard.
+- **Solidity contracts** will enable OrCa and DeFi Vanguard
+- **Circom circuits** will enable ZK Vanguard (Circom) and Picus (Circom)
+- **Picus files** will enable Picus
+- **LLZK files** will enable ZK Vanguard.
 
 ![image](../../../screenshots/project_creation_wizard_project_contents.png)
 <!-- AUDITING-FEATURES: end -->
@@ -86,9 +86,10 @@ Select the types of code included in your project. Your selection determines whi
 ## Dependencies
 
 In this section, you can select your project dependencies. AuditHub supports installing dependencies using the following package managers:
-* `npm`
-* `yarn`
-* `pnpm`
+
+- `npm`
+- `yarn`
+- `pnpm`
 
 You can also indicate whether a `lockfile` is present in your source code and whether your project requires a specific `Node.js` version.
 
@@ -103,17 +104,15 @@ Here you can select the build system supported by your project.
 
 Currently, AuditHub supports the following build systems:
 
-* **Foundry**
+- **Foundry**
 
-* **Hardhat - Legacy** (the initial Hardhat offering)
+- **Hardhat - Legacy** (the initial Hardhat offering)
 
-* **Hardhat - Ignition** (the latest Hardhat offering)
+- **Hardhat - Ignition** (the latest Hardhat offering)
 
 ![image](../../../screenshots/project_creation_wizard_build_system_2.png)
 
-Providing the deployment script path is optional when using DeFi Vanguard. However, if you intend to use OrCa on this project the deployment script path is required.
-In any case you are able to overwrite this setting on OrCa task execution wizard. 
-
+Providing the deployment script path is optional when using DeFi Vanguard. However, if you intend to use OrCa on this project, the deployment script path is required. You can override this setting in the OrCa task wizard.
 
 ![image](../../../screenshots/project_creation_wizard_build_system_3.png)
 
