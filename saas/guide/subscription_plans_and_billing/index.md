@@ -64,7 +64,7 @@ The plan name in the page header updates after activation.
 
 ![Active Individual plan in the organization header](../../screenshots/billing_active_plan_header.png)
 
-The **Subscriptions and Credits** table then shows the paid plan alongside any remaining onboarding bonus credits. Paid monthly subscriptions renew automatically, with a new credit allowance for each billing period. Unused monthly credits do not roll over to the next period.
+The **Subscriptions and Credits** table then shows the paid plan alongside any remaining onboarding bonus credits. Paid monthly subscriptions renew automatically, with a new credit allowance for each billing period. **Unused monthly credits do not roll over to the next period**.
 
 ![Active subscription and onboarding bonus](../../screenshots/billing_active_subscription.png)
 

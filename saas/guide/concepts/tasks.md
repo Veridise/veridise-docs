@@ -108,4 +108,4 @@ See:
 
 ## Resource usage
 
-Tasks consume the organization's shared [credits](/saas/guide/concepts/credits). You can inspect usage per task in [Consumption](/saas/guide/pages/organization_settings/consumption). For Scout's AI-assisted reviews, you can provide project background through [Context Docs](/saas/guide/pages/projects#context-docs).
+Tasks consume the organization's shared [credits](/saas/guide/concepts/credits). You can inspect usage per task in [Consumption](/saas/guide/pages/organization_settings/consumption).
