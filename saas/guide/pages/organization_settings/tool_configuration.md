@@ -3,7 +3,7 @@ title: Tool Configuration
 sidebar_position: 2
 ---
 
-In the **Tool Configuration** section, you can manage your organization’s libraries. 
+In the **Tool Configuration** section, you can manage your organization’s libraries.
 :::info
 An organization library is a collection of either [V] specs, hints, or custom detectors (collectively referred to as **items** for simplicity). These items can be referenced by all members of the organization when configuring tasks; [V] specs and hints for [OrCa](/orca) and custom detectors for [Vanguard](/vanguard).
 :::
@@ -34,5 +34,5 @@ To add a new custom detector, click the `+ Add Detector` button. This opens a fo
 
 Please keep in mind the following:
 
-* Any deviation from the required syntax will trigger a warning and you cannot proceed with the item creation unless all syntax issues are addressed.
-* All items are automatically saved with the `.spec`, `.hint`, or `.luau` file extension, so you do not need to include the extension when naming them.
+- Any deviation from the required syntax will trigger a warning and you cannot proceed with the item creation unless all syntax issues are addressed.
+- All items are automatically saved with the `.spec`, `.hint`, or `.luau` file extension, so you do not need to include the extension when naming them.

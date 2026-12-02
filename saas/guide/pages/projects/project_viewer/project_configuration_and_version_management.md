@@ -5,7 +5,7 @@ sidebar_position: 1
 
 ### Edit Project
 
-To edit a project, click the `pencil` icon located next to the project name. This action opens a wizard similar to the one used during project creation. Note that only the project configuration can be modified here. Uploading new source code versions is handled separately and is described in a later section.
+To edit a project, click the `pencil` icon located next to the project name. This action opens a wizard similar to the one used during [project creation](/saas/guide/pages/projects/create_project). Note that only the project configuration can be modified here. To upload new source code, [create a new version](#create-new-version).
 
 ![image](../../../../screenshots/project_viewer_edit_project.png)
 
@@ -29,7 +29,7 @@ Project versions can be marked as deployed, edited, downloaded, or deleted. Plea
 
 ![image](../../../../screenshots/project_viewer_version_actions_menu.png)
 
-Only the name and the revision (commit hash) are editable for project versions. 
+Only the name and the revision (commit hash) are editable for project versions.
 
 ![image](../../../../screenshots/edit_version.png)
 
@@ -37,17 +37,15 @@ If provided, the revision (commit hash) allows auditors to track the GitHub comm
 
 ![image](../../../../screenshots/version_commit_hash.png)
 
-
 When switching to a different version, a blue check mark indicates the currently active one.
 
 ![image](../../../../screenshots/project_viewer_add_new_version_3.png)
-
 
 ## Source code navigation
 
 ### File Browser
 
-On the left side of the page, the **File Browser** displays all files included in the selected archive, along with a search bar to help locate items quickly. Any file can be opened to view its contents in the **Code Editor**. 
+On the left side of the page, the **File Browser** displays all files included in the selected archive, along with a search bar to help locate items quickly. Any file can be opened to view its contents in the **Code Editor**.
 
 ![image](../../../../screenshots/project_viewer_source_code_navigation.png)
 
@@ -55,11 +53,11 @@ On the left side of the page, the **File Browser** displays all files included i
 
 Right-clicking inside the code editor opens a context menu with several commands, including:
 
-* `Copy`: copies the selected line or lines of code.
-* `Copy Line URL`: copies the URL of the selected line or lines of code.
-* `New Issue from Selection`: creates an issue based on the selected code (described in detail [here](/saas/guide/pages/projects/project_viewer/audit_issue_management.md#create-issue)).
-* `New Thread from Selection`: creates a thread based on the selected code (described in detail [here](/saas/guide/pages/projects/project_viewer/audit_issue_management.md#create-threads)).
-* `Command Palette`: provides access to additional commands.
+- `Copy`: copies the selected line or lines of code.
+- `Copy Line URL`: copies the URL of the selected line or lines of code.
+- `New Issue from Selection`: creates an issue based on the selected code (described in detail [here](/saas/guide/pages/projects/project_viewer/audit_issue_management#create-issue)).
+- `New Thread from Selection`: creates a thread based on the selected code (described in detail [here](/saas/guide/pages/projects/project_viewer/audit_issue_management#create-threads)).
+- `Command Palette`: provides access to additional commands.
 
 ![image](../../../../screenshots/context_menu_code_editor.png)
 
@@ -94,4 +92,3 @@ Noir: .nr
 ```
 
 For additional or custom syntax highlighting support, please contact us.
-
