@@ -63,17 +63,17 @@ const FeatureList = [
       </>
     ),
   },
-  {
-    title: "Picus (Circom)",
-    // Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
-    description: (
-      <>
-        <a href="picus">Picus (Circom)</a> is a legacy Veridise tool to prove
-        that a Circom circuit is deterministic, or find a counterexample if it
-        is underconstrained.
-      </>
-    ),
-  },
+  // {
+  //   title: "Picus (Circom)",
+  //   // Svg: require('@site/static/img/undraw_docusaurus_react.svg').default,
+  //   description: (
+  //     <>
+  //       <a href="picus">Picus (Circom)</a> is a legacy Veridise tool to prove
+  //       that a Circom circuit is deterministic, or find a counterexample if it
+  //       is underconstrained.
+  //     </>
+  //   ),
+  // },
 ];
 
 function Feature({ Svg, title, description }) {
