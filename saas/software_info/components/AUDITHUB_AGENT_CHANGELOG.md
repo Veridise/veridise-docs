@@ -1,8 +1,8 @@
 ---
 sidebar_position: 6
-sidebar_label: AuditHub Agent
+sidebar_label: Scout
 title: Software Changes
-slug: audithub-agent-changelog
+slug: scout-changelog
 ---
 # Software Changes
 
