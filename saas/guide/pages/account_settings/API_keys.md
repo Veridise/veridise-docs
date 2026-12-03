@@ -1,6 +1,6 @@
 ---
 title: API Keys
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 In the **API Keys** section, users can create and revoke their own API keys. Each user can have up to 10 active keys. These API keys can be used to integrate AuditHub into automated workflows, scripts, or CI pipelines (via the [AuditHub client](https://github.com/Veridise/AuditHub-Client)).

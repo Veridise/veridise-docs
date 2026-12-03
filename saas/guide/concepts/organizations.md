@@ -10,6 +10,7 @@ A user can belong to multiple organizations, but only one is active at a time in
 ## Why organizations matter
 
 An organization:
+
 - Defines the collaboration boundary: members can see and work on the same projects.
 - Scopes access control: permissions, roles, and membership apply at the organization level.
 - Scopes project data: projects, versions, tasks, findings, issues, and threads live inside an organization.
@@ -18,6 +19,7 @@ An organization:
 ## What an organization represents
 
 Conceptually, an organization can be associated with a real team or entity working on one or more codebases (e.g., an audit firm, a protocol team, or a client team). It is the "container" for all work in AuditHub:
+
 - [Projects](/saas/guide/concepts/projects)
 - [Versions](/saas/guide/concepts/versions)
 - [Tasks](/saas/guide/concepts/tasks)
@@ -35,13 +37,17 @@ The organization model is defined by what AuditHub currently uses. Key attribute
 
 ### Limits
 
-- **User limit** (optional): The maximum number of users allowed in the organization (support users may not count toward this limit).
+- **Seat limit**: The number of users the organization can accommodate. Pending invitations reserve seats; internal admin and support users do not count toward the limit. See [Seats](/saas/guide/concepts/seats).
+- **Project limit**: The maximum number of projects allowed by the organization's plan.
+
+For plan allowances and billing, see [Subscription Plans, Add-ons, and Billing](/saas/guide/subscription_plans_and_billing).
 
 ### Members and access
 
 The organization model captures who can access the organization and what role they have (e.g., auditor vs. developer). Members can be active or pending (invited but not yet onboarded).
 
 See:
+
 - [Organizations](/saas/guide/pages/organizations) to select or switch your active organization.
 - [Account Settings](/saas/guide/pages/account_settings/organizations) to view your organizations and roles.
 - [User Management](/saas/guide/pages/organization_settings/user_management) to invite new members.

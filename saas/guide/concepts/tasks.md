@@ -12,6 +12,7 @@ For how to review a task run in the UI, see [Task Summary](/saas/guide/pages/pro
 ## Why tasks matter
 
 A task:
+
 - Is the "unit of execution" in AuditHub: it is how tools are actually run.
 - Preserves the run context (tool, version, and configuration) so results are traceable and reviewable.
 - Provides transparency through steps and statuses, making it easier to understand what happened when something fails.
@@ -20,6 +21,7 @@ A task:
 ## What a task represents
 
 Conceptually, a task represents:
+
 - A request to run a specific tool on a specific version of a project.
 - A sequence of steps, including preparation steps (e.g., fetching sources or installing dependencies) and one or more tool-specific steps.
 - The outcome of the run, including status, timing, any errors, and any produced findings/artifacts.
@@ -30,7 +32,7 @@ The task model is defined by what AuditHub currently uses. Key attributes includ
 
 ### Target and identity
 
-- **Tool**: Which tool was run (e.g., OrCa, DeFi Vanguard, ZK Vanguard, Picus).
+- **Tool**: Which tool was run (e.g., OrCa, DeFi Vanguard, ZK Vanguard, Picus, Scout).
 - **Tool version**: The tool version used for this run.
 - **Version**: Which project version the task ran against.
 - **Task name** (optional): A user-friendly label for the task.
@@ -56,6 +58,7 @@ The task model is defined by what AuditHub currently uses. Key attributes includ
 ### Actions
 
 Tasks support a few common actions:
+
 - **Cancel**: Stop a running task.
 - **Run Again**: Re-run the task with the previous wizard settings pre-filled.
 - **Delete Task**: Remove a finished task from the project history.
@@ -87,15 +90,22 @@ Tasks can produce artifacts that can be downloaded and inspected during review.
 ### Version download
 
 After a task runs, you can download:
+
 - The **original** version snapshot, or
 - The **augmented** version snapshot, which includes task-generated artifacts.
 
 ## Where to view and manage tasks
 
 Tasks are launched and reviewed from the **Veridise Audit Tools** panel in the **Project Viewer**:
+
 - Run a tool to create a new task.
 - Use **History** to view all tasks for a tool.
 - Open a task to see its **Task Summary** (status, steps, logs, findings, and artifacts).
 
 See:
+
 - [Task Summary](/saas/guide/pages/projects/project_viewer/task_summary)
+
+## Resource usage
+
+Tasks consume the organization's shared [credits](/saas/guide/concepts/credits). You can inspect usage per task in [Consumption](/saas/guide/pages/organization_settings/consumption).

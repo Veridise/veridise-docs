@@ -6,6 +6,10 @@ slug: backend-changelog
 ---
 # Software Changes
 
+## v2.7.5 - 2026-12-03
+### Added
+- Fetch data of GitHub repos via AuditHub GitHub app, when the app is available on the organization.
+
 ## v2.7.4 - 2026-11-25
 ### Fixed
 - Internal monitoring

@@ -9,7 +9,7 @@ ZK Vanguard is a static analysis tool used to discover common vulnerabilities in
 ZK Vanguard is able to analyze any ZK language that can be translated into
 [the LLZK intermediate circuit representation][llzk-docs], such as [Zirgen], [halo2], and [Plonky3].
 Currently, ZK circuits must be compiled into LLZK before being uploaded to AuditHub.
-An older version of ZK Vanguard which supports circom is available through the [ZK Vanguard (Circom)](/zkvanguard-legacy/) version.
+<!-- An older version of ZK Vanguard which supports circom is available through the [ZK Vanguard (Circom)](/zkvanguard-legacy/) version. -->
 
 ## General Usage Instructions
 

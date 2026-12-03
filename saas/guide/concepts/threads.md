@@ -4,6 +4,7 @@ sidebar_position: 9
 ---
 
 <!-- AUDITING-FEATURES: start -->
+
 In AuditHub, a `thread` is a discussion anchored to a specific place in the codebase. Threads help auditors and developers collaborate while reviewing a project by capturing questions, notes, and decisions directly next to the relevant source context.
 
 Threads are tied back to the project and version you are reviewing, and they provide a lightweight way to discuss code without turning every comment into a tracked [issue](/saas/guide/concepts/issues).
@@ -11,6 +12,7 @@ Threads are tied back to the project and version you are reviewing, and they pro
 ## Why threads matter
 
 A thread:
+
 - Keeps discussion close to the code by attaching it to a specific file and line (or line range).
 - Preserves context and decisions across the team, so review conversations don’t get lost.
 - Makes review faster through navigation features like "go to line" and line-based filtering.
@@ -19,6 +21,7 @@ A thread:
 ## What a thread represents
 
 Conceptually, a thread represents:
+
 - A topic of discussion anchored to a source location in a project version.
 - A set of messages posted over time by participants.
 - A status indicating whether the topic is still active or already resolved.
@@ -47,6 +50,7 @@ The thread model is defined by what AuditHub currently uses. Key attributes incl
 #### Message model
 
 Each thread message captures:
+
 - **Author**: The user who posted the message.
 - **Timestamp**: When the message was posted.
 - **Text**: The message content.
@@ -67,5 +71,8 @@ AuditHub also preserves the message timeline (comments history) for each project
 ## Where to view and manage threads
 
 Threads are managed in the **Audit Issue Management** view of the project viewer. See:
+
 - [Audit Issue Management](/saas/guide/pages/projects/project_viewer/audit_issue_management)
+
+For a project-wide view, see [Conversations](/saas/guide/pages/projects#conversations).
 <!-- AUDITING-FEATURES: end -->
