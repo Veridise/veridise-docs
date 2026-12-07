@@ -134,30 +134,30 @@ const config = {
         ]
       },
     ],
-    [
-      "@docusaurus/plugin-content-docs",
-      {
-        id: "zkvanguard-legacy",
-        path: "zkvanguard-legacy",
-        routeBasePath: "zkvanguard-legacy",
-        sidebarPath: require.resolve("./sidebars.js"),
-        lastVersion: "current",
-        sidebarCollapsed: false,
-        remarkPlugins: [math, dashes],
-        rehypePlugins: [katex],
-      },
-    ],
-    [
-      "@docusaurus/plugin-content-docs",
-      {
-        id: "picus",
-        path: "picus",
-        routeBasePath: "picus",
-        sidebarPath,
-        lastVersion: "current",
-        remarkPlugins: [dashes],
-      },
-    ],
+    // [
+    //   "@docusaurus/plugin-content-docs",
+    //   {
+    //     id: "zkvanguard-legacy",
+    //     path: "zkvanguard-legacy",
+    //     routeBasePath: "zkvanguard-legacy",
+    //     sidebarPath: require.resolve("./sidebars.js"),
+    //     lastVersion: "current",
+    //     sidebarCollapsed: false,
+    //     remarkPlugins: [math, dashes],
+    //     rehypePlugins: [katex],
+    //   },
+    // ],
+    // [
+    //   "@docusaurus/plugin-content-docs",
+    //   {
+    //     id: "picus",
+    //     path: "picus",
+    //     routeBasePath: "picus",
+    //     sidebarPath,
+    //     lastVersion: "current",
+    //     remarkPlugins: [dashes],
+    //   },
+    // ],
     [
       "@docusaurus/plugin-content-docs",
       {
@@ -228,13 +228,13 @@ const config = {
             position: "left",
             label: "ZK Vanguard",
           },
-          {
-            // TODO: replace with dropdown when versions are available.
-            type: "docsVersion",
-            docsPluginId: "zkvanguard-legacy",
-            position: "left",
-            label: "ZK Vanguard (Circom)",
-          },
+          // {
+          //   // TODO: replace with dropdown when versions are available.
+          //   type: "docsVersion",
+          //   docsPluginId: "zkvanguard-legacy",
+          //   position: "left",
+          //   label: "ZK Vanguard (Circom)",
+          // },
           {
             // TODO: replace with dropdown when versions are available.
             type: "docsVersion",
@@ -242,13 +242,13 @@ const config = {
             position: "left",
             label: "Picus",
           },
-          {
-            // TODO: replace with dropdown when versions are available.
-            type: "docsVersion",
-            docsPluginId: "picus",
-            position: "left",
-            label: "Picus (Circom)",
-          },
+          // {
+          //   // TODO: replace with dropdown when versions are available.
+          //   type: "docsVersion",
+          //   docsPluginId: "picus",
+          //   position: "left",
+          //   label: "Picus (Circom)",
+          // },
           // {to: '/blog', label: 'Blog', position: 'left'},
           {
             type: "docsVersionDropdown",
@@ -265,11 +265,11 @@ const config = {
             docsPluginId: "zkvanguard",
             position: "right",
           },
-          {
-            type: "docsVersionDropdown",
-            docsPluginId: "picus",
-            position: "right",
-          },
+          // {
+          //   type: "docsVersionDropdown",
+          //   docsPluginId: "picus",
+          //   position: "right",
+          // },
           {
             type: "docsVersionDropdown",
             docsPluginId: "picus-v2",
