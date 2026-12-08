@@ -75,10 +75,10 @@ Here, you must select the paths relevant to your project:
 
 Select the types of code included in your project. Your selection determines which AuditHub tools will be available to analyze the project’s source code. If none of the options below are selected, AuditHub will not display any tools. This is the default setting, particularly for projects intended for manual review only.
 
-- **Solidity contracts** will enable OrCa and DeFi Vanguard
-- **Circom circuits** will enable ZK Vanguard (Circom) and Picus (Circom)
-- **Picus files** will enable Picus
-- **LLZK files** will enable ZK Vanguard.
+- **Solidity contracts** will enable OrCa, DeFi Vanguard, and Scout
+- **Circom circuits** will enable Scout
+- **Picus files** will enable Picus and Scout
+- **LLZK files** will enable ZK Vanguard and Scout.
 
 ![image](../../../screenshots/project_creation_wizard_project_contents.png)
 <!-- AUDITING-FEATURES: end -->
