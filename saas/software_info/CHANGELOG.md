@@ -5,6 +5,10 @@ title: Software Changes
 slug: changelog
 ---
 # Software Changes
+## v2.11.8 - 2026-12-09
+### Changed
+- Component AuditHub Agent upgraded to version *v1.2.0*.
+
 ## v2.11.7 - 2026-12-03
 ### Changed
 - Component SaaS Backend upgraded to version *v2.7.5*.
