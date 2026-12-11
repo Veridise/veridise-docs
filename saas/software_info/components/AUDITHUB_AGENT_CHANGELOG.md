@@ -6,6 +6,21 @@ slug: scout-changelog
 ---
 # Software Changes
 
+## v1.2.0 - 2026-12-09
+### Added
+- Added progress logging that shows work progress percentage and budget usage percentage periodically during Scout runs.
+- Added resume option for resuming old runs.
+- Added support for project wide context docs.
+- Scout loads findings from past runs into its context.
+
+### Changed
+- Now only confirmed findings are reported by Scout. To get information about proposed but not-yet-investigated issues, one can resume the task.
+- Scout exits successfully and publishes partial results when the configured budget alone stops a scan. A separate fatal error still produces a nonzero exit.
+- Scout recovers completed findings and the current invocation's charges when the final checkpoint is stale or unreadable.
+
+### Fixed
+- Fix issue where Scout could not recover from an inconsistent internal state.
+
 ## v1.1.0 - 2026-11-17
 ### Added
 - Specific reporting in report.md for budget exhaustion
