@@ -6,6 +6,18 @@ slug: frontend-changelog
 ---
 # Software Changes
 
+## v3.1.7 - 2026-12-11
+### Added
+- Resume a Scout task.
+
+### Changed
+- "Display the backend\u2019s repository-access error when version creation returns 404, including GitHub App permission guidance."
+- Scout input directories appear first, with directories and files each sorted alphabetically at every level, including search results.
+
+### Fixed
+- "Fixed issue quick editing so multiple fields retain drafts independently and Save correctly persists each field\u2019s changes."
+- "Moved Scout\u2019s reasoning-budget tooltips below the controls so they no longer cover or block the slider."
+
 ## v3.1.6 - 2026-11-25
 ### Added
 - Scout context project level documents.
