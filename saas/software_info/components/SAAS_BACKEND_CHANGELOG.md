@@ -6,6 +6,10 @@ slug: backend-changelog
 ---
 # Software Changes
 
+## v2.7.7 - 2026-12-16
+### Fixed
+- Handle cloc failures gracefully
+
 ## v2.7.6 - 2026-12-11
 ### Added
 - Include out_of_budget and resumable fields on TaskStep
