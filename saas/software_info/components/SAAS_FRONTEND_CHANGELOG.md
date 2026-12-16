@@ -6,6 +6,14 @@ slug: frontend-changelog
 ---
 # Software Changes
 
+## v3.1.8 - 2026-12-16
+### Added
+- Add extra credits to organizations from the admin panel
+- Scout budget estimation.
+
+### Changed
+- Prevent any request with missing authentication tokens and make concurrent requests wait for token refresh.
+
 ## v3.1.7 - 2026-12-11
 ### Added
 - Resume a Scout task.

@@ -5,6 +5,14 @@ title: Software Changes
 slug: changelog
 ---
 # Software Changes
+## v2.11.11 - 2026-12-16
+### Changed
+- Component SaaS Frontend upgraded to version *v3.1.8*.
+
+## v2.11.10 - 2026-12-16
+### Changed
+- Component SaaS Backend upgraded to version *v2.7.7*.
+
 ## v2.11.9 - 2026-12-11
 ### Changed
 - Component SaaS Backend upgraded to version *v2.7.6*.
