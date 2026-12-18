@@ -6,6 +6,10 @@ slug: scout-changelog
 ---
 # Software Changes
 
+## v1.2.1 - 2026-12-18
+### Security
+- Upgrade dependencies to remove dependence on orjson.
+
 ## v1.2.0 - 2026-12-09
 ### Added
 - Added progress logging that shows work progress percentage and budget usage percentage periodically during Scout runs.
