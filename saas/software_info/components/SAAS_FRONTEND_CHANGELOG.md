@@ -6,6 +6,10 @@ slug: frontend-changelog
 ---
 # Software Changes
 
+## v3.1.9 - 2026-12-18
+### Added
+- Show a yellow warning when Scout exits successfully but reports an error, while preserving the workflow status.
+
 ## v3.1.8 - 2026-12-16
 ### Added
 - Add extra credits to organizations from the admin panel
