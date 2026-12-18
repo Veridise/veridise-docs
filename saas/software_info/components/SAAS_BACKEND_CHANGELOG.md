@@ -6,6 +6,17 @@ slug: backend-changelog
 ---
 # Software Changes
 
+## v2.7.7 - 2026-12-16
+### Fixed
+- Handle cloc failures gracefully
+
+## v2.7.6 - 2026-12-11
+### Added
+- Include out_of_budget and resumable fields on TaskStep
+
+### Changed
+- Allow resuming a scout task after being completed
+
 ## v2.7.5 - 2026-12-03
 ### Added
 - Fetch data of GitHub repos via AuditHub GitHub app, when the app is available on the organization.
