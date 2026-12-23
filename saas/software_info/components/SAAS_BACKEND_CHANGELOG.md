@@ -6,6 +6,10 @@ slug: backend-changelog
 ---
 # Software Changes
 
+## v2.7.8 - 2026-12-23
+### Added
+- Support Scout diff review
+
 ## v2.7.7 - 2026-12-16
 ### Fixed
 - Handle cloc failures gracefully
