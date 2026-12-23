@@ -6,6 +6,11 @@ slug: scout-changelog
 ---
 # Software Changes
 
+## v1.2.2 - 2026-12-23
+### Added
+- Optionally reassess prior Scout findings from a selected AuditHub version during a diff review.
+- Review a patch against the newer source tree with the diff command and container launcher.
+
 ## v1.2.1 - 2026-12-18
 ### Security
 - Upgrade dependencies to remove dependence on orjson.
